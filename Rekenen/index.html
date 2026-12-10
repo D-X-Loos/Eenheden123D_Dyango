@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="nl">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dimensioneel Rekenen</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+</head>
+<body>
+  <div class="container">
+    <div class="row">
+      <div class="col"></div>
+      <div class="col-8">
+        <div class="card">
+          <div class="card-header">Dimensioneel Rekenen</div>
+          <div class="card-body">
+            <div class="input-group mb-3">
+              <select class="form-select" id="dimensie" onchange="nieuweSom()">
+                <option value="1">1D</option>
+                <option value="2">2D</option>
+                <option value="3">3D</option>
+              </select>
+            </div>
+            <div class="row mb-3">
+              <div class="col">
+                <div class="input-group">
+                  <input type="text" class="form-control" id="gegeven" value="345" readonly tabindex="-1" aria-describedby="eenheid-gegeven">
+                  <span class="input-group-text" id="eenheid-gegeven">mm</span>
+                </div>
+              </div>
+              <div class="col">
+                <div class="input-group">
+                  <input type="text" class="form-control" id="antwoord" onkeydown="if (event.key === 'Enter') { check(); }" aria-describedby="eenheid-antwoord">
+                  <span class="input-group-text" id="eenheid-antwoord">cm</span>
+                </div>
+              </div>
+            </div>
+            <div class="d-flex gap-3">
+              <button type="button" class="btn btn-primary flex-fill" onclick="nieuweSom()">Nieuwe Som</button>
+              <button type="button" class="btn btn-success flex-fill" onclick="check()">Check</button>
+            </div>
+            <div class="mt-3 fw-bold" id="feedback"></div>
+          </div>
+          <div class="card-footer">Door Dyango</div>
+        </div>
+      </div>
+      <div class="col"></div>
+    </div>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+    crossorigin="anonymous"></script>
+  <script src="Rekenscript.js"></script>
+</body>
+</html>
